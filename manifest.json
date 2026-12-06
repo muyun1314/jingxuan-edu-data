@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": 1796563712,
-  "generated_at": 1796563712,
-  "count": 13143,
+  "version": 1796565996,
+  "generated_at": 1796565996,
+  "count": 12839,
   "authors": 64,
-  "bytes": 5845614,
-  "sha256": "580f612071463d1526e599c5b13dbe85c912aedc3aa599521b400693f8dd04b4",
+  "bytes": 5689656,
+  "sha256": "d416045a9723b64587df7204be3d56d7985cc96ed6cbdad26aeb016cd4564f78",
   "file": "library.json"
 }
