@@ -1,10 +1,141 @@
 {
-  "schema": 1,
-  "version": 1796566030,
-  "generated_at": 1796566030,
-  "count": 12799,
+  "schema": 2,
+  "version": 254597942007847,
+  "generated_at": 1796735181,
+  "count": 14067,
   "authors": 64,
-  "bytes": 5670031,
-  "sha256": "de61206a4e83f03d3649db50db41e740592713e4cfc4b3e0de4b2c43a932602d",
-  "file": "library.json"
+  "landscape": 4435,
+  "portrait": 9368,
+  "buckets": 16,
+  "bucket_size": 880,
+  "video_fields": [
+    "aweme_id",
+    "sec_uid",
+    "nickname",
+    "desc",
+    "create_time",
+    "duration",
+    "width",
+    "height",
+    "orientation",
+    "category",
+    "reason",
+    "ratio",
+    "aweme_url",
+    "cover",
+    "digg_count",
+    "comment_count",
+    "share_count",
+    "collect_count"
+  ],
+  "author_fields": [
+    "sec_uid",
+    "nickname",
+    "aweme_count",
+    "kept",
+    "total",
+    "unique_id",
+    "short_id",
+    "signature",
+    "avatar",
+    "follower_count",
+    "total_favorited",
+    "following_count",
+    "land",
+    "port",
+    "ratio",
+    "home_url",
+    "last_sync",
+    "fav"
+  ],
+  "files": [
+    {
+      "name": "authors.json",
+      "bytes": 48426,
+      "sha256": "76226bca0829d9cf416e6864df149b3f1bb0f422f9e21439f02239f511a30881"
+    },
+    {
+      "name": "videos/b00.json",
+      "bytes": 331259,
+      "sha256": "4dc704fbe5aa9ce422b1f6946127aa96b67dc0767695b760c21821866c9b1862"
+    },
+    {
+      "name": "videos/b01.json",
+      "bytes": 112491,
+      "sha256": "a5ef11d15ca3e50edfdd917ec6c232282490507d1715e817bc70d92cc350aa1d"
+    },
+    {
+      "name": "videos/b02.json",
+      "bytes": 625189,
+      "sha256": "7bc0d8d12397e994f382a615277eac31a78600889c6389c7ef6073362b55dba6"
+    },
+    {
+      "name": "videos/b03.json",
+      "bytes": 852006,
+      "sha256": "733a9f4c3e8c4dd773ead4413572627d174a965f93ee7ce830ff40aae57dd736"
+    },
+    {
+      "name": "videos/b04.json",
+      "bytes": 450217,
+      "sha256": "3a0a73b440651d75151eb26f04ccddd0d43ff3112fd6b09f1cc82463febf082b"
+    },
+    {
+      "name": "videos/b05.json",
+      "bytes": 208868,
+      "sha256": "7a5723158441867183561392950f1147eb2dabc73ada33c54abf3b0c49111842"
+    },
+    {
+      "name": "videos/b06.json",
+      "bytes": 592090,
+      "sha256": "4887115744f4d3318e4dee9befadd3c41e60359d3a8a1533c28cdd7d2b2f8fd3"
+    },
+    {
+      "name": "videos/b07.json",
+      "bytes": 98198,
+      "sha256": "9410726c0e52c6e14531829730cca76f51867ee74368f2c910a536b1578b6a6e"
+    },
+    {
+      "name": "videos/b08.json",
+      "bytes": 392662,
+      "sha256": "dc58a3c05339cac0f025d308366eaad57bc09c210c48209ecda4d232a4a8cd6c"
+    },
+    {
+      "name": "videos/b09.json",
+      "bytes": 637442,
+      "sha256": "ef467a1b0606d1dee791761d544f9af3f96cb4595ace8a6e8871757df5709f5e"
+    },
+    {
+      "name": "videos/b10.json",
+      "bytes": 912479,
+      "sha256": "3f5856ddcbd68a684d1f28b6751113163209b9d33d23a8c73b9fbe32fd52da9e"
+    },
+    {
+      "name": "videos/b11.json",
+      "bytes": 588286,
+      "sha256": "d04332ba454cccff5fb85f7abc9e620852ca157188e7f7922057245bbebc526c"
+    },
+    {
+      "name": "videos/b12.json",
+      "bytes": 37324,
+      "sha256": "a318ed5e13fed850e3a3cafcf4d86b183b521089988f9ad2db0f4ff069f3fb7e"
+    },
+    {
+      "name": "videos/b13.json",
+      "bytes": 69545,
+      "sha256": "c9d181b8e51120a5efbee4e978418c0185606f1fac522db843b989f304a08565"
+    },
+    {
+      "name": "videos/b14.json",
+      "bytes": 261227,
+      "sha256": "a80ac2ad5414806e224755c85ad881e3ea496fc2baf65056952b08a989b963b8"
+    },
+    {
+      "name": "videos/b15.json",
+      "bytes": 531339,
+      "sha256": "90e8fe0d8242c7ef0897d9a61dfbb3fb661796c93bef37bc492472d51adbbc48"
+    }
+  ],
+  "file": "authors.json",
+  "total_bytes": 6749048,
+  "play_url_source": "client"
 }
