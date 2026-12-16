@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "version": 8376497229490,
-  "generated_at": 1797348680,
-  "released_at": "2026-12-15 23:31:20",
-  "count": 17233,
-  "authors": 63,
-  "landscape": 5192,
-  "portrait": 11756,
+  "version": 203670880190856,
+  "generated_at": 1797418886,
+  "released_at": "2026-12-16 19:01:26",
+  "count": 17312,
+  "authors": 64,
+  "landscape": 5261,
+  "portrait": 11766,
   "buckets": 16,
-  "bucket_size": 1078,
+  "bucket_size": 1082,
   "video_fields": [
     "aweme_id",
     "sec_uid",
@@ -53,18 +53,23 @@
   "files": [
     {
       "name": "authors.json",
-      "bytes": 48980,
-      "sha256": "7f7dbac2d99304299287e7558034a8924c2715378846315c08b42cc73a6c2c26"
+      "bytes": 49788,
+      "sha256": "4dbceae4fc300b54ba3702d3fa74b485977cbc610bcdf0f2e706d1b6e135a0b4"
     },
     {
       "name": "blocks.json",
       "bytes": 104,
-      "sha256": "617dfdb53e254d82b79058c79225f7488501f98b32fb88b562ec8e6cddc7538c"
+      "sha256": "8208f04ee49b36b5043005537cc8d1e0e238b7bcbb07ea8c5541efc8a6178586"
+    },
+    {
+      "name": "library.json",
+      "bytes": 7652424,
+      "sha256": "c9bdef5f83179ef1432d6662eb65f8a1462316b6eb46023d067561a327ecaa52"
     },
     {
       "name": "lite/videos/b00.json",
-      "bytes": 408591,
-      "sha256": "5cd0b17b830b26f3e7938a904569b909bb6bb5cc5499db89686fc836ec7740b1"
+      "bytes": 410481,
+      "sha256": "7d38c834381394805f3db7c5f096dbf0b0661bd72d6d32392ecf970cd0a9b714"
     },
     {
       "name": "lite/videos/b01.json",
@@ -73,18 +78,18 @@
     },
     {
       "name": "lite/videos/b02.json",
-      "bytes": 738065,
-      "sha256": "3b593696e16962d4a3a1360275d02698e935d147378f396687ecf526d189bd0f"
+      "bytes": 748236,
+      "sha256": "57f8f6557cfeb326c89cb2cbb30f100394b35521111aab37d4a2ea5b8bcf1165"
     },
     {
       "name": "lite/videos/b03.json",
-      "bytes": 1038126,
-      "sha256": "24c3d41951c033b03d8a9587fda471f3522ef8407cca0694edf109389ff2bbe3"
+      "bytes": 1043871,
+      "sha256": "4e207c53c6a4d7742c0dc1aeabb1950c479f9da2620e8782c918fef128f445e6"
     },
     {
       "name": "lite/videos/b04.json",
-      "bytes": 556919,
-      "sha256": "68a5a98b803eec797a08975e69c95a67d6ac63e7222f20a03534ed8c656469a7"
+      "bytes": 558375,
+      "sha256": "2c5f101a25afbc0c9474e5c92e4744c93175f0bb5374c5e667bc9282020cb3e1"
     },
     {
       "name": "lite/videos/b05.json",
@@ -93,8 +98,8 @@
     },
     {
       "name": "lite/videos/b06.json",
-      "bytes": 711635,
-      "sha256": "6d34d40d7ab70c17efeff98bfa04f18e3f4bfcb26557b88005b24838d3dff077"
+      "bytes": 719622,
+      "sha256": "73d46f756da67f20afa047975792c8e71ebe234a29c44eeccb6d75e3b8221115"
     },
     {
       "name": "lite/videos/b07.json",
@@ -103,23 +108,23 @@
     },
     {
       "name": "lite/videos/b08.json",
-      "bytes": 505387,
-      "sha256": "a53e8678157666fe0ebbc4be3d5c4570913c96a4b193588ad1628a502925dbf2"
+      "bytes": 507752,
+      "sha256": "5414c863ecfe37733c15c2f778d8f89c2fb5c04ff63cae2af44fe6f2e3701d78"
     },
     {
       "name": "lite/videos/b09.json",
-      "bytes": 786433,
-      "sha256": "c64ff9166b9e58e9b69448e044c9ad4cc085e5a096e7c4400d54320fabaab780"
+      "bytes": 789195,
+      "sha256": "96348648b631a7193faeefa5e6de5db4ac2881f429ae90a6cfe636ad6337e5e5"
     },
     {
       "name": "lite/videos/b10.json",
-      "bytes": 1071019,
-      "sha256": "df1e1dff42f83561b5f467b42940c5b55eca3d60a70cb5b88f3d777078706631"
+      "bytes": 1075202,
+      "sha256": "07850aca4ef262dbe515f5d8b7aa53d32d9db1afbf8a650eaf8a328ab37bacd8"
     },
     {
       "name": "lite/videos/b11.json",
-      "bytes": 737656,
-      "sha256": "a09ce098114dd36ba6964d2912e8d8102390c93a6f6286484a11ff158586ab75"
+      "bytes": 746184,
+      "sha256": "f63c6390a84a4c0ff16b91c2657527f3e1901e6920258dafb16fb80bd7c0bdef"
     },
     {
       "name": "lite/videos/b12.json",
@@ -138,92 +143,92 @@
     },
     {
       "name": "lite/videos/b15.json",
-      "bytes": 667274,
-      "sha256": "6231729dbc1d7e464903b8a18b6f43cd3c9e4e80a8842af799f2bede00429c44"
+      "bytes": 670858,
+      "sha256": "48529d699249138002147e8cf64f4f8813a1b153adf7000c3a71e2874eafeae5"
     },
     {
       "name": "videos/b00.json",
-      "bytes": 557554,
-      "sha256": "d773a7bca2fb4b67292d5501ba4cbcf1b59aa8fd567472c976947531cabf63b4"
+      "bytes": 580046,
+      "sha256": "d3e1acffeb8a031f3b9b582b2c2644fdfd7b33a3bd24440e74d8668967bd295e"
     },
     {
       "name": "videos/b01.json",
-      "bytes": 142886,
-      "sha256": "7816f756d60f612aaa7ff62f0387c699314d414e776bea71d8df0446d8634d45"
+      "bytes": 199465,
+      "sha256": "a12da2600b4a81f9f3d0daa99ca48208785c4065afe0da23dc2f20446a5d31ff"
     },
     {
       "name": "videos/b02.json",
-      "bytes": 1005242,
-      "sha256": "5b9d07d6ab8cea9eb023936c7cfd56083cd9dc22e80c1e243e342ad008aff318"
+      "bytes": 1050404,
+      "sha256": "6b9d1804e9588af8e495ab592d8f48b66ca9d4a050a0cee04916e79c1e8437cc"
     },
     {
       "name": "videos/b03.json",
-      "bytes": 1410013,
-      "sha256": "2d4f55ef489a77f531f6d61e33bc76aea8ebeaeb4808fec12e894e10a149f243"
+      "bytes": 1469814,
+      "sha256": "d96d26b8b76dc5aa45e46159aca72d20bbc63c545f16c3f09c383e850602f95f"
     },
     {
       "name": "videos/b04.json",
-      "bytes": 763289,
-      "sha256": "74e26e947b83810e916f2e5e52351a626a1dec460498a8d7de15dde4a3e0b5d0"
+      "bytes": 789604,
+      "sha256": "4c39f17d3a213b34e903415c3e83683caeff7b83cacdf0d28f24ab64318451a1"
     },
     {
       "name": "videos/b05.json",
-      "bytes": 309640,
-      "sha256": "38b9512a00faa3ee735c22ab7ef43b3f406202666b1f5226b5ade9a901ccf901"
+      "bytes": 351140,
+      "sha256": "04d4734d8ba87737904a6320e95a0226582b3ee87e768e92f462a00ae8ff8e05"
     },
     {
       "name": "videos/b06.json",
-      "bytes": 946697,
-      "sha256": "50a0b86491bcf699c4c8898f8ea5e63edcec58d398fa602c3624049c43498a1c"
+      "bytes": 1000312,
+      "sha256": "1e3713009ec8e5d42cf1458b1bf51c8ed4682945d21f857a8c288d3191389b5c"
     },
     {
       "name": "videos/b07.json",
-      "bytes": 218591,
-      "sha256": "8dd7acb1d388b0c84631d4c9cea5d4a05bc6bfdc4a4031ce6fb21490be0ffa88"
+      "bytes": 225581,
+      "sha256": "fd4337b8331b161eff1a9dab16c477208cd107d0695cc46c5c8b63a32034881d"
     },
     {
       "name": "videos/b08.json",
-      "bytes": 692390,
-      "sha256": "a3bdb1af02b9fe35b788d031221c5a2c45dc49752edd4f816e39716dbbd937fe"
+      "bytes": 714222,
+      "sha256": "f478f19eb92e19ae4297ca54e30712dbf9dd88cfcdb4020c5519a1597c62eb25"
     },
     {
       "name": "videos/b09.json",
-      "bytes": 1039244,
-      "sha256": "c0588a1450e9fd2ccc41a849d36cfbb5586984d066271e39ebc76af6787af5c2"
+      "bytes": 1110828,
+      "sha256": "09cdb9b64afdc8f853d59bee54ef1f15e66f66cccd37c32cf49ad0fee74ac7d4"
     },
     {
       "name": "videos/b10.json",
-      "bytes": 1422945,
-      "sha256": "ccbd74c118d7f6c046331b5de150c7d4982288282969544e190df0f549667d34"
+      "bytes": 1499884,
+      "sha256": "4996d0c68b4ce4d954dce94198a58e78ee7d311f440dd8a44d65e5f8b257d10f"
     },
     {
       "name": "videos/b11.json",
-      "bytes": 990544,
-      "sha256": "579adf1faf06334bbaa540cde8b2162fb1322a2cc23e98f2e941c2505c80c8cc"
+      "bytes": 1064117,
+      "sha256": "c212cc33599bed1ad031a4c2748b38274fb6f04ec815bea6dc8c3617348e479d"
     },
     {
       "name": "videos/b12.json",
-      "bytes": 139049,
-      "sha256": "b12502da9c031add6a08f268a5637f2f27cc5b12097270589c69dcb9fd4aa646"
+      "bytes": 145233,
+      "sha256": "7f73027482adfae817bedeff7fd1a1a071dc8d5d594cd79a938fea6eba07f258"
     },
     {
       "name": "videos/b13.json",
-      "bytes": 132756,
-      "sha256": "91657b48233e07fd13dd91ce9713025f35384a693ef371f74dc8874173846a06"
+      "bytes": 135967,
+      "sha256": "2ca037168eaac2d221992cb7d06963df6bf0a8c1e6c9c088a7b7a66cc806fdc0"
     },
     {
       "name": "videos/b14.json",
-      "bytes": 346031,
-      "sha256": "c21d363bf33061e8bbd62e09cde552a6df33759f208d6729100779b52eca6589"
+      "bytes": 354817,
+      "sha256": "7a39bfab8a1467092a0f767318e55b453c8588568e01d0106401c1e4591d6aff"
     },
     {
       "name": "videos/b15.json",
-      "bytes": 906894,
-      "sha256": "8b00435ce68105ea2a3ebcca089ace6292f87cfaafa47fa31700838df608a334"
+      "bytes": 945765,
+      "sha256": "f17aa5832a00b899f82a3a2b4d9332a59d6bc8c3ad0e468951e774926d31df87"
     }
   ],
-  "file": "authors.json",
-  "total_bytes": 19328196,
+  "file": "library.json",
+  "total_bytes": 27643533,
   "play_url_source": "client",
   "blocked": 0,
   "unblocked": 0
