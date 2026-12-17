@@ -1,9 +1,18 @@
 {
   "schema": 2,
-  "version": 203670880190856,
-  "generated_at": 1797418886,
-  "released_at": "2026-12-16 19:01:26",
+  "version": 161504008084146,
+  "generated_at": 1797518578,
+  "released_at": "2026-12-17 22:42:58",
   "count": 17312,
+  "subjects": [
+    "英语",
+    "语文",
+    "数学",
+    "历史",
+    "地理",
+    "生物",
+    "科学"
+  ],
   "authors": 64,
   "landscape": 5261,
   "portrait": 11766,
@@ -54,17 +63,17 @@
     {
       "name": "authors.json",
       "bytes": 49788,
-      "sha256": "4dbceae4fc300b54ba3702d3fa74b485977cbc610bcdf0f2e706d1b6e135a0b4"
+      "sha256": "6dc400d7c7aaa8dde38686f0e8dd4fe6213491b2eb3680561fbca08dedd9f683"
     },
     {
       "name": "blocks.json",
       "bytes": 104,
-      "sha256": "8208f04ee49b36b5043005537cc8d1e0e238b7bcbb07ea8c5541efc8a6178586"
+      "sha256": "440eb3219b0f163c09c8950e8b0f886dedaa2e77a193ebac6199f46ca597b109"
     },
     {
       "name": "library.json",
       "bytes": 7652424,
-      "sha256": "c9bdef5f83179ef1432d6662eb65f8a1462316b6eb46023d067561a327ecaa52"
+      "sha256": "4c79136b93d04985bf11453ac3df1c49836265afcaa06c97955c8e38733fd6c5"
     },
     {
       "name": "lite/videos/b00.json",
@@ -145,6 +154,86 @@
       "name": "lite/videos/b15.json",
       "bytes": 670858,
       "sha256": "48529d699249138002147e8cf64f4f8813a1b153adf7000c3a71e2874eafeae5"
+    },
+    {
+      "name": "tv/videos/b00.json",
+      "bytes": 132949,
+      "sha256": "496b61d550c40913972f6f9ceb56c35a68c9654b2184c45dbf5e665359d42ab0"
+    },
+    {
+      "name": "tv/videos/b01.json",
+      "bytes": 78505,
+      "sha256": "82ad4f5efbf1ae93fa6634092cfd9867be7f1a8ad88afc589683dbe7a8838738"
+    },
+    {
+      "name": "tv/videos/b02.json",
+      "bytes": 226525,
+      "sha256": "f54c5f426428f545e92bbde89d7222b01418e23e71ee1ee8d8ffc1dc5d638cd5"
+    },
+    {
+      "name": "tv/videos/b03.json",
+      "bytes": 362037,
+      "sha256": "fac00d2eb2172528843e85243e0d1d35a12488d6bdb2ed1308ccb2db58885d24"
+    },
+    {
+      "name": "tv/videos/b04.json",
+      "bytes": 150923,
+      "sha256": "11e0c9f451614474ee948301c307a4f4f4a375c15bea19a3c1f12db54bf8ea8a"
+    },
+    {
+      "name": "tv/videos/b05.json",
+      "bytes": 172207,
+      "sha256": "e0d20bcb8c5e2f073b457d9639d99b6b126dc4021eb18f13987fd537bb2888a8"
+    },
+    {
+      "name": "tv/videos/b06.json",
+      "bytes": 255985,
+      "sha256": "04fc22bf7b1371ff94f606ab5fc187f08fa8264d7fe8ca761602c23f11aa7420"
+    },
+    {
+      "name": "tv/videos/b07.json",
+      "bytes": 55619,
+      "sha256": "dd108a82c994b29ef827dc4784aa183fa2e9784e0c6686b53c1d036cbb6c1650"
+    },
+    {
+      "name": "tv/videos/b08.json",
+      "bytes": 163222,
+      "sha256": "870e9675e7d02a4f69d3a484295f46ae1accfa2452ed2827cb3ce3cbead6067c"
+    },
+    {
+      "name": "tv/videos/b09.json",
+      "bytes": 315494,
+      "sha256": "71e9c31861e3dabdd135a512fc2fc179d79c8c84af3439992bd191144689c836"
+    },
+    {
+      "name": "tv/videos/b10.json",
+      "bytes": 400458,
+      "sha256": "d2798940e4a027b3c70fa6e10f03daa7ab3b673abb2652467e3341e80236efb9"
+    },
+    {
+      "name": "tv/videos/b11.json",
+      "bytes": 294413,
+      "sha256": "2555a1438620e90de37128c55cb31c8f881977189c288b8a54a3cf1d8e135c4d"
+    },
+    {
+      "name": "tv/videos/b12.json",
+      "bytes": 18581,
+      "sha256": "16c84b740f588a32b057f257e3b23fb9dad4820a660acb5c78821186994555dc"
+    },
+    {
+      "name": "tv/videos/b13.json",
+      "bytes": 52969,
+      "sha256": "a2718087d3db5b57e9235f515681cfb8c5cdb28de4661547936f111210489169"
+    },
+    {
+      "name": "tv/videos/b14.json",
+      "bytes": 101768,
+      "sha256": "38c498f231cdb4b8f48f76e3b6ebf49086192268c167b74ca41d56609922a9e0"
+    },
+    {
+      "name": "tv/videos/b15.json",
+      "bytes": 240566,
+      "sha256": "56907d82da9103eabf65b2a5d986f7960e6306f9b998b569e820e22caed45e97"
     },
     {
       "name": "videos/b00.json",
@@ -228,7 +317,7 @@
     }
   ],
   "file": "library.json",
-  "total_bytes": 27643533,
+  "total_bytes": 30665754,
   "play_url_source": "client",
   "blocked": 0,
   "unblocked": 0
